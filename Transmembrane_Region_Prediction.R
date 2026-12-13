@@ -702,7 +702,9 @@ cat("Amino acids may appear more than once.\n")
 cat("Uppercase and lowercase letters are accepted.\n")
 cat("Numbers and unsupported symbols are not accepted.\n")
 
-# Replace the example below with your own protein sequence.
+# Replace the example sequence below to experiment with the algorithm.
+# Alternatively, enter your own sequences directly in Section 15
+# without modifying the code.
 
 user_sequences <- c(
   "MLVIFWLLVIFWLLVIFWLDEKRQST"
@@ -800,7 +802,9 @@ text((starts + ends) / 2, c(2, 1), paste(starts, ends, sep = "-"))
 mtext(paste("Reference coverage:", coverage, "%"), side = 3, line = 0.3)
 
 
-# 15. Read protein sequences from standard input
+# 15. Interactive protein sequence analysis
+# Enter one or more protein sequences through standard input.
+# Each sequence is validated and analyzed independently.
 
 run_standard_input <- function() {
 

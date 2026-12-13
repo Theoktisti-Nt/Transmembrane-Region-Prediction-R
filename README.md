@@ -13,7 +13,7 @@ Prediction of potential transmembrane regions in protein sequences based on amin
 - Hydrophobicity values taken from the `hydrophobicity.txt` file and incorporated into the R code.
 - Hydrophobicity classification and symbolic representation of amino acids.
 - Protein sequence validation.
-- Sliding window of 19 consecutive amino acids with a step size of 1.
+- Sliding window of 19 consecutive amino acids with a step size of 1, based on the approach described by Kyte and Doolittle (1982, pp. 107 and 119).
 - Calculation of mean hydrophobicity for each window.
 - Comparison of four thresholds: 0.50, 0.60, 0.65 and 0.75.
 - Identification of highly hydrophobic windows and grouping of consecutive positive windows into potential transmembrane regions using a threshold of 0.75.
@@ -84,5 +84,5 @@ No external R packages are required. The `hydrophobicity.txt` file is provided f
 ## References
 
 - Glykos, N. M. UNIX/Linux course material, MSc in Applied Bioinformatics, Democritus University of Thrace, including the hydrophobicity.txt file.
-- Kyte, J. and Doolittle, R. F. (1982). A simple method for displaying the hydropathic character of a protein. https://doi.org/10.1016/0022-2836(82)90515-0
+- Kyte, J. and Doolittle, R. F. (1982). A simple method for displaying the hydropathic character of a protein. Journal of Molecular Biology, 157(1), 105–132. https://doi.org/10.1016/0022-2836(82)90515-0
 - UniProt – PD-L1 (Q9NZQ7): https://www.uniprot.org/uniprotkb/Q9NZQ7/entry
